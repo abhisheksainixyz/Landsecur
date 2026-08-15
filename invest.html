@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How investing works — Landsecur</title>
+    <meta
+      name="description"
+      content="How Landsecur lets you invest money and own villa projects in Goa and Karjat."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1F3A32" />
+          <path d="M12 42L32 18L52 42H12Z" fill="#E8D5A3" />
+          <rect x="26" y="34" width="12" height="12" fill="#1F3A32" />
+        </svg>
+        <span class="logo-word">Landsecur</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="goa.html">Goa</a>
+        <a href="karjat.html">Karjat</a>
+        <a href="invest.html" aria-current="page">How investing works</a>
+        <a class="btn btn-primary" href="#interest">Start investing</a>
+      </nav>
+    </header>
+
+    <div class="wrap page-hero">
+      <p class="eyebrow">Ownership, not a timeshare</p>
+      <h1>Put money into land. Take home a share of the villas.</h1>
+      <p class="lede">
+        Landsecur packages villa estates so many families can own what used to require a full
+        second-home cheque. You buy a percentage. You receive income. You sleep in the house.
+      </p>
+    </div>
+
+    <section class="how">
+      <div class="wrap">
+        <div class="steps">
+          <div class="step">
+            <span class="num">KYC</span>
+            <h3>Onboard</h3>
+            <p>PAN, address, and source-of-funds checks. Resident Indians and NRIs (NRO) are welcome.</p>
+          </div>
+          <div class="step">
+            <span class="num">SPV</span>
+            <h3>Subscribe</h3>
+            <p>You subscribe to the project company that owns the Goa or Karjat land and buildings.</p>
+          </div>
+          <div class="step">
+            <span class="num">ESCROW</span>
+            <h3>Fund</h3>
+            <p>Money sits in escrow until a minimum raise is met. Construction draws are milestone-based.</p>
+          </div>
+          <div class="step">
+            <span class="num">YIELD</span>
+            <h3>Operate</h3>
+            <p>After handover, rental pools pay owners quarterly. Nights are booked in a shared calendar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Compare the two</p>
+            <h2>Goa for the coast. Karjat for the weekenders.</h2>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-body">
+              <h3>Palmeira, Goa</h3>
+              <p>Higher capital value, 9% target hospitality yield, 14 owner nights, winter-led occupancy.</p>
+              <a class="btn btn-ghost" href="goa.html">View Goa</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3>Neev, Karjat</h3>
+              <p>Lower entry to a full estate, 11% target yield, 18 owner nights, Mumbai–Pune weekend demand.</p>
+              <a class="btn btn-ghost" href="karjat.html">View Karjat</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="interest">
+      <div class="wrap">
+        <p class="eyebrow">Allocation request</p>
+        <h2>Tell us how you want to own.</h2>
+        <form class="form-card" id="interest-form">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@email.com" />
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required placeholder="+91" />
+          <label for="choice">Preferred project</label>
+          <select id="choice" name="choice">
+            <option>Palmeira, Goa</option>
+            <option>Neev Residences, Karjat</option>
+            <option>Both — help me decide</option>
+          </select>
+          <label for="ticket">Indicative ticket</label>
+          <select id="ticket" name="ticket">
+            <option>₹2.5 – 5 lakh</option>
+            <option>₹5 – 15 lakh</option>
+            <option>₹15 lakh – 50 lakh</option>
+            <option>₹50 lakh and above</option>
+          </select>
+          <label for="note">Anything we should know</label>
+          <textarea id="note" name="note" rows="4" placeholder="NRI, family office, first villa, timeline…"></textarea>
+          <button class="btn btn-primary" type="submit">Request a call</button>
+          <p class="form-note" id="form-note">
+            Thank you. A Landsecur partner will write to you with the Goa and Karjat term sheets.
+          </p>
+          <p class="disclaimer">
+            Submitting this form does not create an investment contract. Documents follow KYC.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap foot-grid">
+        <div>
+          <strong class="logo-word">Landsecur</strong>
+          <p>Invest in, and own, villa projects across India. Starting with Goa and Karjat.</p>
+        </div>
+        <div>
+          <a href="goa.html">Palmeira, Goa</a>
+          <a href="karjat.html">Neev, Karjat</a>
+          <a href="invest.html">How investing works</a>
+        </div>
+        <div>
+          <a href="mailto:invest@landsecur.in">invest@landsecur.in</a>
+          <p>Mumbai · Panaji · Karjat</p>
+        </div>
+      </div>
+      <div class="wrap legal">
+        Landsecur communications are for discussion only. Seek independent legal and tax advice. © 2026
+        Landsecur.
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
